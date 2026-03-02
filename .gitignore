@@ -1,0 +1,12 @@
+_targets/
+.Rprofile
+.Rhistory
+.RData
+.Ruserdata
+*.rds
+*.csv
+data/raw/
+data/processed/
+data/final/
+.DS_Store
+*.swp
